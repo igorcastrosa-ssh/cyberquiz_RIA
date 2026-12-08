@@ -1,0 +1,168 @@
+.app {
+  max-width: 780px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+header {
+  border-bottom: 2px solid #253e60;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+}
+
+h1 {
+  margin: 0;
+  color: #253e60;
+}
+
+h2 {
+  font-size: 23px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+.card {
+  padding: 24px;
+  background: white;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  margin-bottom: 18px;
+}
+
+button {
+  border: 1px solid #253e60;
+  border-radius: 4px;
+  padding: 10px 16px;
+  color: white;
+  background: #253e60;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #36577f;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.account,
+.button-row,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.account,
+.button-row {
+  justify-content: space-between;
+}
+
+.account {
+  margin-bottom: 20px;
+}
+
+nav {
+  margin-bottom: 24px;
+}
+
+nav button {
+  background: white;
+  color: #253e60;
+}
+
+nav button[aria-current="page"],
+nav button:hover {
+  background: #253e60;
+  color: white;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.option {
+  text-align: left;
+  background: white;
+  color: #202b3b;
+  border: 1px solid #9caec3;
+}
+
+.option:hover:not(:disabled) {
+  background: #edf2f8;
+}
+
+.option.selected,
+.option.selected:hover:not(:disabled) {
+  background: #253e60;
+  color: white;
+  border-color: #253e60;
+}
+
+progress {
+  width: 100%;
+  accent-color: #253e60;
+}
+
+.score {
+  font-size: 38px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.correct {
+  color: #176333;
+  font-weight: bold;
+}
+
+.incorrect,
+.error {
+  color: #a12626;
+}
+
+.error {
+  overflow-wrap: anywhere;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 6px;
+  border-bottom: 1px solid #d5dce5;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  margin-top: 32px;
+  color: #596577;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .app {
+    margin-top: 20px;
+    padding: 0 12px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  th,
+  td {
+    font-size: 14px;
+  }
+}
